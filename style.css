@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+}
+
+.embrulho {
+    height: 100vh;
+    width: 100vw;
+}
+
+.container-esquerdo {
+    display: inline-block;
+    width: 60%;
+    padding: 135px;
+    margin-top: 22%;
+}
+
+.container-direito {
+    display: inline-block;
+    background-color: rgba(93, 93, 125, 0.16);
+    height: 200vh;
+    position: absolute;
+
+
+}
+
+img {
+    position: relative;
+    top: 25%;
+    right: 150px;
+}
+
+h1 {
+    font-size: 70px;
+    line-height: 80px;
+    letter-spacing: 0px;
+    color: rgba(93, 93, 125, 1);
+    width: 368px;
+
+}
+
+p {
+    font-size: 28px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    color: rgba(93, 93, 125, 0.6);
+    margin: 15px 0;
+    width: 540px;
+}
+
+button {
+    width: 269px;
+    height: 62px;
+    background-color: rgba(148, 153, 234, 1);
+    box-shadow: 0px 10px 24px 0px rgba(148, 153, 234, 0.098);
+    color: rgba(255, 255, 255, 1);
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+
+}
+
+button:hover {
+    opacity: .8;
+}
+
+button:active {
+    opacity: .5;
+}
+
+a {
+    font-size: 28px;
+    line-height: 65px;
+    color: rgba(93, 93, 125, 1);
+
+}
+
+a:nth-child(2) {
+    opacity: .4;
+}
+
+header {
+    margin: 24px 0 0 51px;
+}
+
+@media screen and (max-width: 900px) {
+    .container-esquerdo {
+        width: 100%;
+        height: 50%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .container-direito {
+        display: block;
+        height: auto;
+        width: 100%;
+        position: static;
+        padding: 40px;
+    }
+
+    img {
+        position: static;
+        max-width: 90%;
+    }
+
+    header {
+        display: none;
+    }
+
+    h1 {
+        font-size: 36px;
+        line-height: 52px;
+        width: auto;
+        margin: 58px 50px 0 50px;
+        text-align: center;
+    }
+
+    p {
+        margin: 15px 40px;
+        width: auto;
+        text-align: center;
+        font-size: 14px;
+        line-height: 24px;
+    }
+    button {
+        margin: 0 auto;
+        display: block;
+    }
+   
+}
+@media screen and (max-width: 330px) {
+    .container-esquerdo {
+        height: 70%;
+    }
+}
+    
